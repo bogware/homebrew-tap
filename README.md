@@ -1,7 +1,10 @@
-# Bogform Homebrew tap
+# bogware Homebrew tap
 
-```sh
-brew install --cask bogware/tap/bogform
-```
+Homebrew casks for bogware's command-line tools.
 
-The cask here is published automatically by Bogform's release workflow, for stable releases. Don't edit it by hand.
+| Tool | Install |
+|---|---|
+| [Bogform](https://github.com/bogware/bogform) | `brew install --cask bogware/tap/bogform` |
+| [Disk Space Cowboy](https://github.com/bogware/disk-space-cowboy) | `brew install --cask bogware/tap/dscowboy` |
+
+The casks here are published automatically by each tool's release workflow, for stable releases. Don't edit them by hand.
